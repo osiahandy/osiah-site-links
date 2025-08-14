@@ -1,0 +1,28 @@
+{
+  "social": {
+    "instagram": "https://instagram.com/osiah_ig",
+    "facebook": "https://facebook.com/OsiahUK",
+    "x": "https://x.com/osiahband",
+    "youtube": "https://www.youtube.com/@OSIAH",
+    "tiktok": "https://www.tiktok.com/@osiahuk",
+    "bandcamp": "https://osiahuk.bandcamp.com",
+    "spotify": "https://open.spotify.com/artist/4zdj6e05Eh8uLVJ6V0V3Mu?si=y3A7FWa5RD6do2GWXu_nSgE"
+  }
+}
+{
+  "nav": [
+    { "label": "About",       "href": "#about" },
+    { "label": "Discography", "href": "#discography" },
+    { "label": "Merch",       "href": "#merch" },
+    { "label": "Shows",       "href": "#shows" },
+    { "label": "Contact",     "href": "#contact" }
+  ],
+  "social": {
+"social": {
+    "instagram": "https://instagram.com/osiah_ig",
+    "facebook": "https://facebook.com/OsiahUK",
+    "x": "https://x.com/osiahband",
+    "youtube": "https://www.youtube.com/@OSIAH",
+    "tiktok": "https://www.tiktok.com/@osiahuk",
+  }
+}
